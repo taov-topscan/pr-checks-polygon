@@ -1,3 +1,5 @@
+# shop-api
+# image
 FROM alpine:latest
 RUN apk add --no-cache curl
 CMD ["sleep", "1"]
